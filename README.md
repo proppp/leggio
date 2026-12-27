@@ -1,6 +1,6 @@
 # Leggio
 
-**The music stand that turns its own pages.** Leggio is a free sheet-music reader for Windows tablets and PCs: it turns
+**The music stand your tablet always wanted to be.** Leggio is a free sheet-music reader for Windows tablets and PCs: it turns
 your PDF folders into a library, trims the margins so the notes fill the screen, and turns pages with a tap, a swipe or a
 foot pedal. No ads, no account, no tracking.
 

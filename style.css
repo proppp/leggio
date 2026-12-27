@@ -30,6 +30,7 @@ nav a:hover { color: var(--text); text-decoration: none; }
 .hero p.lead { font-size: 20px; color: #D6D6DC; margin: 0 0 30px; max-width: 34em; }
 .hero .art { position: relative; }
 .hero .art img.big { width: 100%; max-width: 440px; display: block; margin: 0 auto; filter: drop-shadow(0 40px 70px rgba(0,0,0,.55)); }
+.hero .art img.tablet { width: 100%; max-width: 480px; height: auto; display: block; margin: -20px auto -40px; }
 .hero .art img.shot { width: 100%; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 40px 90px rgba(0,0,0,.6); }
 .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 600;
@@ -48,8 +49,10 @@ section p.intro { color: var(--dim); margin: 0 0 32px; max-width: 46em; }
 .card h3 { margin: 0 0 6px; font-size: 18px; }
 .card p { margin: 0; color: var(--dim); font-size: 15.5px; }
 .card .sym { font-size: 26px; line-height: 1; margin-bottom: 12px; display: block; color: var(--accent); }
-.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
-.shots img { width: 100%; border-radius: 12px; border: 1px solid var(--line); }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 8px 24px; margin: 0 -20px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; display: block; }
+.shots figcaption { color: var(--dim); font-size: 15px; text-align: center; margin-top: -8px; }
 .feature { display: flex; gap: 28px; align-items: center; background: var(--panel); border: 1px solid var(--line);
          border-radius: 22px; padding: 30px; }
 .feature .disc { flex: none; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center;
@@ -77,6 +80,7 @@ footer a { color: var(--dim); margin-right: 18px; }
   .hero { grid-template-columns: 1fr; padding-top: 24px; }
   .hero .art { order: -1; }
   .hero .art img.big { max-width: 260px; }
+  .hero .art img.tablet { max-width: 340px; }
   nav a { margin-left: 14px; }
   .feature { flex-direction: column; text-align: center; }
 }
