@@ -1,14 +1,21 @@
 # Leggio
 
-**The music stand your tablet always wanted to be.** Leggio is a free sheet-music reader for Windows tablets and PCs: it turns
-your PDF folders into a library, trims the margins so the notes fill the screen, and turns pages with a tap, a swipe or a
-foot pedal. No ads, no account, no tracking.
+[![The same page of sheet music twice: a PDF with wide white margins, and filling the screen in Leggio](img/social.png)](https://proppp.github.io/leggio/)
+
+A free sheet music reader for Windows tablets and PCs. It finds the notes on every page of your PDFs and cuts off the white
+margins, by itself.
+
+I play the piano, and my old Surface was way too slow for sheet music, so I made my own :P It also turns pages with a tap, a
+swipe or a foot pedal, shows two pages side by side, sorts your PDFs by composer, searches IMSLP, and lets you scribble all
+over the music. No ads, no account, no tracking.
 
 - Website: https://proppp.github.io/leggio/
-- Help, and how to build your own pedal: https://proppp.github.io/leggio/support.html
-- Privacy policy: https://proppp.github.io/leggio/privacy.html
+- Make your own page turner pedal, out of arcade buttons and tape: https://proppp.github.io/leggio/pedal.html
+- Help: https://proppp.github.io/leggio/support.html
+- Me playing the piano: https://www.youtube.com/@Propp_
 
-This repository holds the website and the place for [questions, ideas and problem reports](https://github.com/proppp/leggio/issues).
-The app itself will be in the Microsoft Store.
+It's coming to the Microsoft Store. Found a bug or got an idea? [Tell me here](https://github.com/proppp/leggio/issues).
 
-Leggio is an independent app, not affiliated with IMSLP / Project Petrucci LLC or MuseScore.
+(This is just the website and the bug list. The app's code isn't here.)
+
+Not affiliated with IMSLP / Project Petrucci LLC.

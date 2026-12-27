@@ -3,99 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Help &amp; feedback · Leggio</title>
-<meta name="description" content="Help for Leggio, the sheet-music reader for Windows: adding music, margins, pedals, pens, IMSLP, and how to report a problem.">
+<title>Leggio help: adding music, margins, pens, pedals</title>
+<meta name="description" content="Help for Leggio, the free sheet music reader for Windows: adding your PDFs, margins, pen notes, page turner pedals and IMSLP.">
 <meta name="theme-color" content="#141416">
+<link rel="canonical" href="https://proppp.github.io/leggio/support.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leggio">
+<meta property="og:url" content="https://proppp.github.io/leggio/support.html">
+<meta property="og:title" content="Help for Leggio">
+<meta property="og:image" content="https://proppp.github.io/leggio/img/social.png">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a class="brand" href="index.html"><img src="img/icon.svg" alt="">Leggio</a>
-    <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+    <a class="brand" href="index.html"><img src="img/icon.svg" width="40" height="40" alt="">Leggio</a>
+    <nav><a href="index.html">Home</a><a href="pedal.html">Pedals</a><a href="privacy.html">Privacy</a></nav>
   </header>
   <main><article>
-    <h1>Help &amp; feedback</h1>
-    <div class="date">Something odd, or an idea? Most answers are below. If yours is not, write on
-      <a href="https://github.com/proppp/leggio/issues/new/choose">Leggio's GitHub page</a> (it needs a free GitHub
-      account).</div>
+    <h1>Help</h1>
+    <div class="date">Something broken, or got an idea? If it's not down here,
+      <a href="https://github.com/proppp/leggio/issues/new/choose">tell me on GitHub</a> (you need a free account there).</div>
 
-    <h2>Getting started</h2>
+    <h2>The basics</h2>
     <details><summary>How do I add my sheet music?</summary>
-      <p>The first time Leggio starts, it shows the folders that hold PDFs and lets you pick them. Later: Settings &gt;
-        Your music, to add or remove folders. Leggio never moves, renames or changes your files.</p></details>
-    <details><summary>Where are my notes and annotations?</summary>
-      <p>In Documents\Leggio, unless you chose another folder (Settings &gt; Your notes). Put that folder in OneDrive,
-        Dropbox or Syncthing to have your notes on every device. Uninstalling Leggio keeps them.</p></details>
-    <details><summary>Can my pen marks go into the PDF files themselves?</summary>
-      <p>Yes: Settings &gt; Your notes &gt; Pen marks: "also in the PDF files". They are written as standard PDF annotations
-        that other readers show too, and they keep following your edits in Leggio (erase or undo, and the PDF changes
-        with it). It is off by default, so your files stay untouched.</p></details>
+      <p>Leggio asks when you start it the first time. Later it's in Settings &gt; Your music. Your files stay where they
+        are, with the names they have.</p></details>
+    <details><summary>How do I turn pages?</summary>
+      <p>Tap the right or left side of the page, swipe, use the mouse wheel or a pedal. Keys work too: <kbd>→</kbd>
+        <kbd>PgDn</kbd> <kbd>Space</kbd> go forward, <kbd>←</kbd> <kbd>PgUp</kbd> go back. <kbd>F11</kbd> switches between
+        full screen and a window, <kbd>Esc</kbd> goes to the library.</p></details>
+    <details><summary>It cuts off too much (or not enough)</summary>
+      <p>Tap the middle of the page and pick whole page, gentle, normal or tight. You can also pinch to zoom. Pinch all the
+        way out and you're back to normal.</p></details>
+    <details><summary>Pages are blurry or slow</summary>
+      <p>Tap the middle of the page and change the quality: 100 % is the sharpest, 65 % the fastest. Huge colour scans are
+        just slow, sorry ^_^;;; Leggio loads the next pages while you play, so you mostly won't notice.</p></details>
 
-    <h2>Reading and turning pages</h2>
-    <details><summary>Turning pages</summary>
-      <p>Tap the right or left part of the page, swipe, press <kbd>→</kbd> <kbd>PgDn</kbd> <kbd>Space</kbd> (next) or
-        <kbd>←</kbd> <kbd>PgUp</kbd> (previous), roll the mouse wheel, or use a pedal. <kbd>F11</kbd> switches between full
-        screen and a window; <kbd>Esc</kbd> goes back to the library.</p></details>
-    <details><summary>The margins are cut too much / not enough</summary>
-      <p>Tap the middle of the page and choose the crop: whole page, gentle, normal or tight. Pinch to zoom into a part;
-        pinch all the way out to get your layout back.</p></details>
-    <details><summary>Pages look blurry or turn slowly</summary>
-      <p>Page quality is in the toolbar (tap the middle of the page): 100 % is the sharpest, 65 % the fastest. Very large
-        colour scans are the slowest kind of PDF; Leggio prepares the next pages while you play to hide that.</p></details>
+    <h2>Pen and notes</h2>
+    <details><summary>Where are the pen tools?</summary>
+      <p>Press the side button on your pen, hold a finger on the page, or right-click. A round menu pops up with everything
+        in it. The pen always writes. Fingers turn pages, unless you pick a tool with a finger: then they draw until you
+        take a little break.</p></details>
+    <details><summary>Where are my notes?</summary>
+      <p>In Documents\Leggio, or wherever you moved them (Settings &gt; Your notes). Put that folder in OneDrive, Dropbox or
+        Syncthing and you'll have them on all your devices. Just don't scribble on the same page on two devices at once:
+        the last one to save wins. Uninstalling Leggio doesn't delete your notes.</p></details>
+    <details><summary>Can my pen marks go into the PDF itself?</summary>
+      <p>Yep. Settings &gt; Your notes &gt; Pen marks &gt; "also in the PDF files". Other PDF apps can see them then, and you
+        can still erase or undo them in Leggio. It's off by default, so Leggio doesn't touch your files unless you say so.</p></details>
 
     <h2>Pedals</h2>
     <details><summary>Setting up a pedal</summary>
-      <p>Settings &gt; Pedal &gt; set up: press the pedal for the next page, then the one for the previous page. Bluetooth
-        pedals are paired in Windows' Bluetooth settings first. Pedals that type keys work even without the setup.</p></details>
+      <p>Settings &gt; Pedal &gt; Set up the pedal, then press them when it asks. Got a Bluetooth one? Pair it in Windows'
+        Bluetooth settings first. A lot of pedals act like a keyboard, and those usually work right away.</p></details>
 
-    <h2 id="pedal">Build your own pedal</h2>
-    <p>A page turner for about ten euros and an afternoon, usually without soldering.</p>
-    <ul>
-      <li>A "zero delay" USB encoder: the small game-controller board sold for arcade joysticks, with its USB cable and
-        plug-in wires.</li>
-      <li>Two foot switches that make contact only while you press them ("momentary, normally open"): the kind made for
-        guitars or sewing machines.</li>
-      <li>A piece of two-wire cable, and a box or a small plank to mount the switches on.</li>
-    </ul>
+    <details id="pedal"><summary>I don't have a pedal</summary>
+      <p>Make one! Two arcade buttons, a piece of wood and some tape: <a href="pedal.html">here's how</a>.</p></details>
+
+    <h2>IMSLP and web pages</h2>
+    <details><summary>Where do my downloads go?</summary>
+      <p>Into Documents\Leggio\Downloads, and they show up in your library.</p></details>
+    <details><summary>It says it needs WebView2</summary>
+      <p>Most PCs already have it. If yours doesn't, get the free Evergreen one from
+        <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft</a> and start Leggio again.</p></details>
+
+    <h2>Found a bug?</h2>
     <ol>
-      <li>Connect each foot switch to one button input of the board. Every input has two pins, signal and ground: one wire
-        to each, either way round.</li>
-      <li>Plug the board into your PC. Windows sees a game controller; there is nothing to install.</li>
-      <li>In Leggio: Settings &gt; Pedal &gt; Set up the pedal, and press each pedal when asked.</li>
-    </ol>
-    <p>Two tips: glue rubber feet under it, because on a wooden floor a pedal walks away. And an old gamepad works just as well,
-      with the wires of two switches soldered to two of its buttons.</p>
-
-    <h2>Pen</h2>
-    <details><summary>Opening the tools</summary>
-      <p>Press the pen's side button near the screen, long-press with a finger, or right-click with a mouse: a round menu opens with the pen,
-        highlighter, eraser, shapes, text, colours and sizes. The pen always writes; fingers turn pages, unless you picked
-        a tool with a finger (then fingers draw until they rest for a few seconds).</p></details>
-
-    <h2>Web pages and IMSLP</h2>
-    <details><summary>"Web pages need Microsoft's WebView2 Runtime"</summary>
-      <p>Windows 11 and most Windows 10 PCs have it. If yours does not, install the free Evergreen runtime from
-        <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft's WebView2 page</a> and start Leggio again.</p></details>
-    <details><summary>Where do downloaded scores go?</summary>
-      <p>Into Documents\Leggio\Downloads, which is part of your library. Editions of the same IMSLP work are listed together.</p></details>
-
-    <h2>Reporting a problem</h2>
-    <ol>
-      <li>Settings &gt; Help &gt; <strong>Save a bug report</strong> puts a text file on your desktop: Leggio's version, its
-        settings and the last two days of its logs.</li>
-      <li>Look through it: reports on GitHub are public, and the logs can mention the pieces you opened. Your folder names
-        are left out.</li>
-      <li><a href="https://github.com/proppp/leggio/issues/new/choose">Open an issue on GitHub</a>, say in a sentence what
-        happened, and drop the file into the text box.</li>
+      <li>Settings &gt; Help &gt; <strong>Save a bug report</strong>. That puts a text file on your desktop.</li>
+      <li>Have a quick look inside. GitHub is public, and the file can mention the pieces you opened. (Your folder names
+        are already taken out.)</li>
+      <li><a href="https://github.com/proppp/leggio/issues/new/choose">Tell me on GitHub</a> what happened and drop the file
+        in there.</li>
     </ol>
   </article></main>
 </div>
 <footer>
   <div class="wrap">
-    <div><a href="index.html">Home</a><a href="privacy.html">Privacy</a></div>
-    <div>© 2026 Leggio · an independent app, not affiliated with IMSLP / Project Petrucci LLC or MuseScore</div>
+    <div><a href="index.html">Home</a><a href="pedal.html">Make a pedal</a><a href="privacy.html">Privacy</a><a href="https://www.youtube.com/@Propp_">My YouTube (piano, sometimes)</a></div>
+    <div>© 2026 Propp · not affiliated with IMSLP / Project Petrucci LLC</div>
   </div>
 </footer>
 </body>

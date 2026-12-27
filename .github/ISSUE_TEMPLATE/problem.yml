@@ -1,25 +1,25 @@
-name: Something is not working
-description: Tell what happened, and attach a bug report if you can.
+name: Something's broken
+description: Tell me what happened, with a bug report if you can.
 labels: ["problem"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Everything you write here is public.** Leave out names, addresses and anything else you would rather keep to yourself.
+        **Everything here is public**, so leave out anything private.
   - type: textarea
     id: what
     attributes:
       label: What happened?
-      description: What did you do, what did you expect, and what did Leggio do instead?
+      description: What did you do, and what did Leggio do instead of what you wanted?
     validations:
       required: true
   - type: textarea
     id: report
     attributes:
       label: Bug report file (optional, but it helps a lot)
-      description: "In Leggio: Settings > Help > Save a bug report. Look through the file on your desktop (its logs can mention the pieces you opened), then drop it here."
+      description: "In Leggio: Settings > Help > Save a bug report. It lands on your desktop. Have a quick look inside (it can mention the pieces you opened), then drop it here."
   - type: input
     id: pc
     attributes:
       label: Your PC or tablet
-      placeholder: "e.g. Surface Pro 9, Windows 11, with a Bluetooth pedal"
+      placeholder: "e.g. Surface Pro 9, Windows 11, Bluetooth pedal"

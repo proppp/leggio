@@ -5,7 +5,7 @@ body:
   - type: textarea
     id: idea
     attributes:
-      label: Your idea or question
-      description: "If it is about playing, say what you were doing at the instrument: that helps more than a feature name. Everything here is public."
+      label: What's on your mind?
+      description: "If it's about playing, tell me what you were doing at the piano (or whatever you play): that helps the most. Everything here is public."
     validations:
       required: true

@@ -3,74 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leggio · the music stand your tablet always wanted to be</title>
-<meta name="description" content="Leggio is a free sheet-music reader for Windows tablets and PCs: your PDF library in seconds, automatic margins, pen annotations, foot pedals, IMSLP built in. No ads, no account, no tracking.">
+<title>Leggio: free sheet music reader for Windows tablets and PCs</title>
+<meta name="description" content="Free sheet music reader for Windows. Cuts the white margins off your PDFs by itself, turns pages with a pedal, lets you write on the music. No ads, no account.">
 <meta name="theme-color" content="#141416">
 <link rel="canonical" href="https://proppp.github.io/leggio/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Leggio">
 <meta property="og:url" content="https://proppp.github.io/leggio/">
-<meta property="og:title" content="Leggio · the music stand your tablet always wanted to be">
-<meta property="og:description" content="A free sheet-music reader for Windows tablets and PCs. Trims the margins, turns pages with a tap, a swipe or a foot pedal, takes your pencil marks. No ads, no account, no tracking.">
+<meta property="og:title" content="Leggio: sheet music on your tablet, minus the margins">
+<meta property="og:description" content="A free sheet music reader for Windows, made by a pianist with a slow old tablet. No ads, no account, no tracking.">
 <meta property="og:image" content="https://proppp.github.io/leggio/img/social.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The same page of sheet music twice: with wide white margins as a PDF, and filling the screen in Leggio">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Leggio",
+  "alternateName": "Leggio Sheet Music",
+  "description": "Free sheet music reader for Windows tablets and PCs. Finds the notes on every page of a PDF and cuts off the white margins by itself.",
+  "url": "https://proppp.github.io/leggio/",
+  "image": "https://proppp.github.io/leggio/img/social.png",
+  "applicationCategory": "MultimediaApplication",
+  "applicationSubCategory": "Sheet music reader",
+  "operatingSystem": "Windows 10, Windows 11",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "featureList": [
+    "Cuts off the white margins of sheet music PDFs automatically",
+    "Two pages side by side",
+    "Turns pages by tap, swipe, keyboard or foot pedal",
+    "Writing on the music with a pen, a finger or the mouse",
+    "Library by composer and title",
+    "IMSLP search and downloads"
+  ],
+  "author": { "@type": "Person", "name": "Propp", "url": "https://www.youtube.com/@Propp_" }
+}
+</script>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a class="brand" href="index.html"><img src="img/icon.svg" alt="">Leggio</a>
-    <nav><a href="#features">Features</a><a href="#look">Pictures</a><a href="#pedal">Pedals</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+    <a class="brand" href="index.html"><img src="img/icon.svg" width="40" height="40" alt="">Leggio</a>
+    <nav><a href="#margins">Margins</a><a href="#features">Features</a><a href="pedal.html">Pedals</a><a href="support.html">Help</a></nav>
   </header>
 
   <main>
   <div class="hero">
     <div>
-      <h1>The music stand your tablet <em>always wanted to be</em>.</h1>
-      <p class="lead">Leggio turns your PDF sheet music into a tidy library, trims the margins so the notes fill the
-        screen, and turns pages with a tap, a swipe or a foot pedal. Free for Windows tablets and PCs. No ads, no
-        account, no tracking.</p>
+      <h1>Sheet music on your tablet. <em>Minus the margins.</em></h1>
+      <p class="lead">Hey, Propp here! My old Surface was way too slow for sheet music, so I made my own reader. It finds
+        the notes on every page and cuts off all the white around them, by itself. Bigger notes, same screen.</p>
+      <p class="lead">It's free. No ads, no account, no tracking.</p>
       <div class="buttons">
         <span class="btn soon">Coming soon to the Microsoft Store</span>
-        <a class="btn ghost" href="#features">See what it does</a>
+        <a class="btn ghost" href="#features">What else it does</a>
       </div>
-      <p class="small">Windows 10 (1809 and later) and Windows 11 · touch, pen, mouse and keyboard</p>
+      <p class="small">For Windows 10 (1809 or newer) and Windows 11. Works with touch, pen, mouse, keyboard and feet.</p>
     </div>
-    <div class="art">
-      <img class="tablet" src="img/pen.webp" width="922" height="1365" alt="The first page of Liszt's Sonata in B minor in Leggio, with fingerings and notes in red and blue ink and the round tool menu open">
+    <div class="pair">
+      <figure><figcaption>The PDF</figcaption>
+        <img src="img/sheet-music-with-margins.webp" width="802" height="1188" fetchpriority="high" alt="A page of piano music as a PDF on a tablet: wide white margins, a dirty scan edge and black bars around small notes"></figure>
+      <figure class="after"><figcaption>The same page in Leggio</figcaption>
+        <img src="img/sheet-music-without-margins.webp" width="802" height="1188" fetchpriority="high" alt="The same page in Leggio: the margins are cut off and the notes fill the whole screen"></figure>
     </div>
   </div>
 
+  <section id="margins">
+    <h2>Bye bye, margins</h2>
+    <p class="intro">PDFs are made for paper, so on a tablet you mostly get a nice view of the white around the music. Not here.</p>
+    <div class="grid two">
+      <div class="card"><h3>It does it by itself</h3>
+        <p>Leggio looks at every single page, finds the staves and keeps just the music. No dragging little crop boxes around.</p></div>
+      <div class="card"><h3>Old scans too</h3>
+        <p>The black edges go, and pages that jump left and right stay in the middle.</p></div>
+      <div class="card"><h3>One size for the whole piece</h3>
+        <p>So the notes don't grow and shrink every time you turn the page.</p></div>
+      <div class="card"><h3>You're still the boss</h3>
+        <p>Too tight? Pick gentle, normal or tight, pinch, or go back to the whole page. Your PDF isn't touched.</p></div>
+    </div>
+  </section>
+
   <section id="features">
-    <h2>Made by a pianist, for playing</h2>
-    <p class="intro">Leggio was born on an old Surface Pro that had one job: put the right page in front of you, right
-      now. Everything in it serves that.</p>
+    <h2>What else it does</h2>
+    <p class="intro">Leggio is Italian for music stand. It's pretty much that, but with undo.</p>
     <div class="grid">
-      <div class="card"><span class="sym">&#9835;</span><h3>A library that sorts itself</h3>
-        <p>Point it at your folders: thousands of PDFs become a library by composer and title in seconds. Nothing is
-          moved or renamed.</p></div>
-      <div class="card"><span class="sym">&#9634;</span><h3>More music, less margin</h3>
-        <p>Margins are trimmed automatically, so the notes fill the screen: gentle, normal, tight or the whole page. On a
-          wide screen, two pages lie side by side like an open book.</p></div>
-      <div class="card"><span class="sym">&#10140;</span><h3>Page turns that keep up</h3>
-        <p>Tap, swipe, keyboard, mouse wheel or a foot pedal. The next pages are ready before you need them.</p></div>
-      <div class="card"><span class="sym">&#9998;</span><h3>Pen, without eraser crumbs</h3>
-        <p>Fingerings, circles, hairpins, text. Your pen's side button opens a round tool menu right under your hand.</p></div>
-      <div class="card"><span class="sym">&#9776;</span><h3>Every edition in one place</h3>
-        <p>Search the IMSLP public-domain library inside Leggio, download editions and see them listed together.</p></div>
-      <div class="card"><span class="sym">&#9790;</span><h3>Easy on the eyes</h3>
-        <p>A warm night filter that follows the sunset in your city, brightness a swipe away, a practice timer on the page.</p></div>
+      <div class="card"><span class="sym">&#9707;</span><h3>Two pages at once</h3>
+        <p>Turn the tablet sideways and it's like a real book. The next pages are already loaded when you get there.</p></div>
+      <div class="card"><span class="sym">&#10140;</span><h3>Turns pages</h3>
+        <p>Tap, swipe, arrow keys, mouse wheel or a pedal. Your hands are busy, I know.</p></div>
+      <div class="card"><span class="sym">&#9998;</span><h3>Lets you scribble</h3>
+        <p>Fingerings, hairpins, angry circles around that one bar. The button on your pen opens a little round menu.</p></div>
+      <div class="card"><span class="sym">&#9835;</span><h3>Finds your PDFs</h3>
+        <p>Pick your folders and you get a library by composer and title, even if you've hoarded thousands of them. Your
+          files stay where they are.</p></div>
+      <div class="card"><span class="sym">&#9776;</span><h3>Knows IMSLP</h3>
+        <p>Search it and download scores without leaving the app. All your editions of a piece end up in one spot.</p></div>
+      <div class="card"><span class="sym">&#9790;</span><h3>Is nice at night</h3>
+        <p>The screen gets warmer when the sun goes down in your city. Can't help you with the neighbours though.</p></div>
     </div>
   </section>
 
   <section id="look">
     <h2>What it looks like</h2>
-    <p class="intro">Leggio itself, with public-domain scores.</p>
-    <div class="shots">
-      <figure><img src="img/two-pages.webp" width="1380" height="1017" loading="lazy" alt="Two pages of a sonata side by side, filling the whole screen, with pen marks">
-        <figcaption>Turn the tablet sideways: two pages, like an open book.</figcaption></figure>
-      <figure><img src="img/library.webp" width="1380" height="1017" loading="lazy" alt="The library: composers on the left, the works of Chopin on the right, favourites with a star">
-        <figcaption>Your folders, sorted by composer, title or form.</figcaption></figure>
+    <div class="look">
+      <figure><img src="img/write-on-sheet-music.webp" width="922" height="1365" loading="lazy" alt="The first page of Liszt's Sonata in B minor in Leggio, with fingerings and notes in red and blue ink and the round tool menu open">
+        <figcaption>Scribble all over it. There's undo.</figcaption></figure>
+      <div>
+        <figure><img src="img/two-pages-side-by-side.webp" width="1380" height="1017" loading="lazy" alt="Two pages of sheet music side by side in Leggio, filling the whole screen, with pen marks">
+          <figcaption>Sideways? Two pages.</figcaption></figure>
+        <figure><img src="img/sheet-music-library.webp" width="1380" height="1017" loading="lazy" alt="Leggio's sheet music library: composers on the left, the works of Chopin on the right, favourites with a star">
+          <figcaption>The library, by composer, title or form.</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -78,20 +125,36 @@
     <div class="feature">
       <div class="disc"><svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="4" y="12" width="18" height="24" rx="4.5" fill="#1B1B1D"/><rect x="26" y="12" width="18" height="24" rx="4.5" fill="#1B1B1D"/><path d="M15.5 19l-5 5 5 5M32.5 19l5 5-5 5" fill="none" stroke="#FFC966" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div>
-        <h3>Any pedal, learned in two presses</h3>
-        <p>Bluetooth and USB page turners, game-controller pedals, or one you build yourself for about ten euros from two
-          foot switches and a small USB board.</p>
-        <a class="btn ghost" href="support.html#pedal">How to build your own</a>
+        <h2>Works with your pedal</h2>
+        <p>Bluetooth or USB: press each side once and Leggio knows it. No pedal? Make one. Mine is an arcade kit from
+          AliExpress, some wood chipboard and tape. pls don't judge me ^_-</p>
+        <a class="btn ghost" href="pedal.html">Make your own page turner pedal</a>
       </div>
     </div>
+  </section>
+
+  <section id="questions">
+    <h2>Questions</h2>
+    <dl class="faq">
+      <dt>Is it really free?</dt>
+      <dd>Yep. No ads, no trial, nothing to buy.</dd>
+      <dt>Does it run on my Surface?</dt>
+      <dd>Mine is a Surface Pro from 2017 with the slowest processor they sold, and it's fine there. So yours should be ok.</dd>
+      <dt>What can it open?</dt>
+      <dd>PDFs, scanned or not. It won't play the music for you, that's your job.</dd>
+      <dt>Does it need internet?</dt>
+      <dd>Only for IMSLP and the built-in browser. The rest works offline.</dd>
+      <dt>iPad? Android? Mac?</dt>
+      <dd>Just Windows for now, sorry.</dd>
+    </dl>
   </section>
   </main>
 </div>
 
 <footer>
   <div class="wrap">
-    <div><a href="privacy.html">Privacy</a><a href="support.html">Help &amp; feedback</a></div>
-    <div>© 2026 Leggio · an independent app, not affiliated with IMSLP / Project Petrucci LLC or MuseScore</div>
+    <div><a href="support.html">Help</a><a href="pedal.html">Make a pedal</a><a href="privacy.html">Privacy</a><a href="https://www.youtube.com/@Propp_">My YouTube (piano, sometimes)</a></div>
+    <div>© 2026 Propp · not affiliated with IMSLP / Project Petrucci LLC</div>
   </div>
 </footer>
 </body>
